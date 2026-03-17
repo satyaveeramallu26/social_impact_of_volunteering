@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Dashboard | VolunteerMobilize</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+    <script src="/socket.io/socket.io.js"></script>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <span>🛡️ VolunteerMobilize</span>
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="emergency.html">Emergency</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <header class="dashboard-header">
+            <h2>Matching Volunteers</h2>
+            <a href="emergency.html" class="btn btn-secondary">New Request</a>
+        </header>
+
+        <section id="requestSummary" class="profile-summary" style="border-left-color: var(--secondary-color);">
+            <!-- Emergency request summary will be injected here -->
+            <p>Loading request details...</p>
+        </section>
+
+        <h3>Available Volunteers (Matching Location & Skill)</h3>
+        <br>
+        <div id="matchingVolunteersList" class="grid">
+            <!-- Filtered volunteers will be injected here -->
+            <p>Scanning for volunteers...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

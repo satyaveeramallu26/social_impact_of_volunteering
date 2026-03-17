@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volunteer Mobilization System | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+    <script src="/socket.io/socket.io.js"></script>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <span>🛡️ VolunteerMobilize</span>
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="emergency.html">Emergency</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <header class="hero">
+            <h1>Real-Time Volunteer Mobilization</h1>
+            <p>Connecting heroes with emergencies in seconds. Join our network or request immediate assistance.</p>
+        </header>
+
+        <!-- Live Statistics -->
+        <section id="statsSection" class="stats-container" style="display: flex; justify-content: center; gap: 3rem; margin-bottom: 3rem; text-align: center;">
+            <div class="stat-item">
+                <h2 id="totalVolunteersCount">--</h2>
+                <p>HEROES ONLINE</p>
+            </div>
+            <div class="stat-item">
+                <h2 id="activeNeedsCount">--</h2>
+                <p>ACTIVE REQUESTS</p>
+            </div>
+        </section>
+
+        <section class="grid">
+            <div class="card">
+                <h2>I want to Volunteer</h2>
+                <p>Register your skills and location to help those in need in your local community.</p>
+                <br>
+                <a href="volunteer.html" class="btn btn-primary">Volunteer Registration</a>
+            </div>
+
+            <div class="card">
+                <h2>Emergency Request</h2>
+                <p>Need urgent help? Submit a request and we will connect you with available volunteers nearby.</p>
+                <br>
+                <a href="emergency.html" class="btn btn-secondary">Request Help</a>
+            </div>
+        </section>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="notificationToast" style="display: none; position: fixed; top: 80px; right: 20px; background: var(--primary-color); color: white; padding: 1rem; border-radius: 8px; box-shadow: var(--shadow); z-index: 2000;">
+        <p id="notificationText"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

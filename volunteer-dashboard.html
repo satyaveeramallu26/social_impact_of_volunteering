@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volunteer Dashboard | VolunteerMobilize</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+    <script src="/socket.io/socket.io.js"></script>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <span>🛡️ VolunteerMobilize</span>
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="emergency.html">Emergency</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <header class="dashboard-header">
+            <h2>Volunteer Dashboard</h2>
+            <button id="logoutBtn" class="btn btn-danger">Logout</button>
+        </header>
+
+        <section id="profileSection" class="profile-summary">
+            <!-- Profile data will be injected here -->
+            <p>Loading profile...</p>
+        </section>
+
+        <h3>Emergency Requests Near You</h3>
+        <br>
+        <div id="requestsList" class="grid">
+            <!-- Emergency requests will be injected here -->
+            <p>No active emergency requests at the moment.</p>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="notificationToast" style="display: none; position: fixed; top: 80px; right: 20px; background: var(--secondary-color); color: white; padding: 1rem; border-radius: 8px; box-shadow: var(--shadow); z-index: 2000; animation: slideIn 0.3s ease-out;">
+        <p id="notificationText"></p>
+    </div>
+
+    <!-- Confirmation Modal (Simple Alert/Injection) -->
+    <div id="statusMessage" style="display: none; position: fixed; bottom: 20px; right: 20px; background: #43a047; color: white; padding: 1rem 2rem; border-radius: 8px; box-shadow: var(--shadow); transition: all 0.3s ease;">
+        Request Accepted Successfully!
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
